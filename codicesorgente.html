@@ -2,26 +2,124 @@
 <html lang="it">
 <head>
     <meta charset="UTF-8">
-    <title>Il mio progetto</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzeria Bella Napoli</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff3e0;
+            margin: 0;
+            text-align: center;
+        }
+
+        header {
+            background-color: #b22222;
+            color: white;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #333;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        h2 {
+            color: #b22222;
+        }
+
+        .menu {
+            background-color: white;
+            margin: 15px auto;
+            padding: 15px;
+            max-width: 400px;
+            border-radius: 10px;
+        }
+
+        img {
+            width: 300px;
+            border-radius: 15px;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
 </head>
+
 <body>
 
-    <h1>Benvenuti nel mio progetto!</h1>
+    <header>
+        <h1>🍕 Pizzeria Bella Napoli 🍕</h1>
+        <p>La vera pizza italiana!</p>
+    </header>
 
-    <h2>Chi sono</h2>
-    <p>Ciao! Questa è la mia prima pagina HTML.</p>
+    <nav>
+        <a href="#chi-siamo">Chi siamo</a>
+        <a href="#menu">Menù</a>
+        <a href="#contatti">Contatti</a>
+    </nav>
 
-    <h2>I miei interessi</h2>
-    <ul>
-        <li>Musica</li>
-        <li>Sport</li>
-        <li>Videogiochi</li>
-    </ul>
+    <section id="chi-siamo">
+        <h2>Chi siamo</h2>
+        <p>
+            Benvenuti nella Pizzeria Bella Napoli!
+            Siamo una pizzeria che prepara ogni giorno
+            pizze gustose utilizzando ingredienti freschi
+            e di qualità.
+        </p>
 
-    <h2>Una foto</h2>
-    <img src="immagine.jpg" width="300">
+        <img src="immagine.jpg" alt="La nostra pizza">
+    </section>
 
-    <p>Grazie per aver visitato la mia pagina</p>
+    <section id="menu">
+        <h2>🍕 Il nostro menù</h2>
+
+        <div class="menu">
+            <h3>Margherita - 6,00 €</h3>
+            <p>Pomodoro, mozzarella e basilico.</p>
+        </div>
+
+        <div class="menu">
+            <h3>Marinara - 5,00 €</h3>
+            <p>Pomodoro, aglio, origano e olio.</p>
+        </div>
+
+        <div class="menu">
+            <h3>Diavola - 8,00 €</h3>
+            <p>Pomodoro, mozzarella e salame piccante.</p>
+        </div>
+
+        <div class="menu">
+            <h3>Quattro Formaggi - 9,00 €</h3>
+            <p>Mozzarella, gorgonzola, fontina e parmigiano.</p>
+        </div>
+    </section>
+
+    <section id="contatti">
+        <h2>📞 Contatti</h2>
+        <p>Indirizzo: Via Roma, 10</p>
+        <p>Telefono: 333 1234567</p>
+        <p>Orario: Tutti i giorni dalle 18:00 alle 23:00</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Pizzeria Bella Napoli - Tutti i diritti riservati</p>
+        <p>Grazie per aver visitato il nostro sito!</p>
+    </footer>
 
 </body>
 </html>
